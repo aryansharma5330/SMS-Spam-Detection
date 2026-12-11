@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SMS Spam Detector</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
 </head>
 <body>
     <div class="box">
@@ -11,8 +12,8 @@
         <p>Enter your SMS below, and we wiill tell you whether it is spam or safe</p>
 
         <form method="POST" action="/predict">
-            <textarea name="message" placeholder="Paste The content here..."required>{{msf if msg}}</textarea><br>
-            <button type=""submit>Check</button>
+            <textarea name="message" placeholder="Paste The SMS here..."required>{{msf if msg}}</textarea><br>
+            <button type="submit">Check</button>
         </form>
         {% if result %}
             <h3 class="{{color}}">{{result}}</h3>
