@@ -23,12 +23,12 @@ def predict():
 
     if result == 1 or str(result).lower() == 'spam':
         output = "SPAM ! "
-        color = red 
+        color = "red" 
     else:
         output = "HAM...."
         color = "green"
 
     return render_template('index.html', result=output, color=color, msg=msg)
 
-    if __name__ == '__main__':
-        app.run(debug==True)
+if __name__ == '__main__':
+    app.run(debug=True, port=5000)

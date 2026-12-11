@@ -10,7 +10,7 @@
         <h2>SMS spam Detector</h2>
         <p>Enter your SMS below, and we wiill tell you whether it is spam or safe</p>
 
-        <form action="POST" action="/predict">
+        <form method="POST" action="/predict">
             <textarea name="message" placeholder="Paste The content here..."required>{{msf if msg}}</textarea><br>
             <button type=""submit>Check</button>
         </form>
